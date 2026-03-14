@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Store, Shield, Globe, Trash2, Save, Database, Code, Download, Upload, Cloud } from "lucide-react";
+import { Store, Globe, Save, Database, Code, Download, Upload, Cloud } from "lucide-react";
 import { collection, addDoc, getDocs, query, limit, Timestamp } from "firebase/firestore";
 import { db } from "../firebase";
 
